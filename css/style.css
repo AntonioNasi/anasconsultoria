@@ -1,0 +1,25 @@
+:root{
+    --bg-light: #f4f1ea;
+    --text-dark: #212529;
+    --accent: #9e472a;
+    --accent-hover: #7a351f;
+    --white: #ffffff;
+    --gray-light: #e5e1d8;
+    --gray-text: #4a4e52;
+            
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--bg-light);
+}
+html{
+    scroll-behavior: smooth;
+}
