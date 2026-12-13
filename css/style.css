@@ -7,7 +7,7 @@
     --gray-light: #e5e1d8;
     --gray-text: #4a4e52;
             
-    --font-heading: 'Playfair Display', serif;
+    --font-heading: 'Merriweather', serif;
     --font-body: 'Inter', sans-serif;
 }
 
@@ -22,4 +22,36 @@ body{
 }
 html{
     scroll-behavior: smooth;
+}
+
+header .contNav{
+    display: flex;
+    border-bottom: solid 1px;
+    border-color: var(--accent);
+}
+header .contNav .navLarge{
+    display: flex;
+    width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+    padding: .4rem;
+}
+.navLarge .logo{
+    width: 20%;
+}
+.navLarge .menu{
+    width: 80%;
+}
+.navLarge .menu ul{
+    display: flex;
+    list-style: none;
+    justify-content: end;
+}
+.navLarge .menu ul li{
+    margin: 0rem 0rem 0rem 1rem;
+}
+.navLarge .menu ul li a{
+    text-decoration: none;
+    color: var(--text-dark);
+    font-family: var(--font-body);
 }
