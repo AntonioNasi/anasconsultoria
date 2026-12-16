@@ -6,6 +6,7 @@
     --white: #ffffff;
     --gray-light: #e5e1d8;
     --gray-text: #4a4e52;
+    --sombra: rgba(33, 37, 41, .3);
             
     --font-heading: 'Merriweather', serif;
     --font-body: 'Inter', sans-serif;
@@ -26,15 +27,13 @@ html{
 
 header .contNav{
     display: flex;
-    border-bottom: solid 1px;
-    border-color: var(--accent);
 }
 header .contNav .navLarge{
     display: flex;
     width: 1200px;
     margin: 0 auto;
     align-items: center;
-    padding: .4rem;
+    padding: .8rem;
 }
 .navLarge .logo{
     width: 20%;
@@ -54,4 +53,203 @@ header .contNav .navLarge{
     text-decoration: none;
     color: var(--text-dark);
     font-family: var(--font-body);
+}
+
+/* Div Hero */
+header .contHero{
+    background-color: var(--gray-light);
+    padding: 2rem 0rem 0rem;
+}
+header .contHero .hero{
+    display: flex;
+    align-items: center;
+    width: 1200px;
+    margin: 0 auto;
+}
+header .contHero .hero .l-heroBox{
+    width: 50%;
+    text-align: right;
+    padding-right: 1rem;
+}
+header .contHero .hero .l-heroBox h1{
+    font-family: var(--font-body);
+    font-size: 3rem;
+    font-weight: 900;
+}
+header .contHero .hero .l-heroBox p{
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+header .contHero .hero .l-heroBox span{
+    display: block;
+}
+header .contHero .hero .l-heroBox .meuBtn{
+    margin: 2rem 0rem;
+    padding: .4rem .5rem;
+    border-radius: .3rem;
+    border: none;
+    background-color: var(--accent);
+    color: var(--bg-light);
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+header .contHero .hero .r-heroBox{
+    width: 40%;
+    padding-left: 1rem;
+}
+header .contHero .hero .r-heroBox img{
+    width: 100%;
+}
+
+/* Catalogo de temas */
+.temas{
+    padding: 3rem 0rem;
+}
+.temas .cxTemas{
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    align-content: center;
+}
+.temas .cxTemas .temaItem{
+    background-color: var(--gray-light);
+    padding: 0rem 0rem 1rem 0rem;
+    display: flex;
+    flex-basis: 200px;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.temas .cxTemas .temaItem h3, p, a{
+    margin: 0rem 1rem;
+}
+
+/* Services */
+.publico{
+    background-color:var(--bg-light);
+    height: auto;
+    margin-top: -5px;
+    padding: 4rem 0rem;
+}
+.contPub{
+    width: 1200px;
+    margin: 0 auto;
+}
+.contPub h2{
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 900;
+    font-family: var(--font-body);
+    color: var(--text-dark);
+}
+#titSecSer{
+    color: var(--accent);
+}
+#subTitSec{
+    text-align: center;
+    color: var(--gray-text);
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: 1rem;
+}
+.contPub .cxPub{
+    display: flex;
+    column-gap: 2rem;
+    padding: 4rem 0rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.contPub .cxPub .cardPub{
+    border-radius: 1rem;
+    padding: 2rem;
+    background-color: var(--gray-light);
+    flex-basis: 300px;
+    display: flex;
+    flex-direction:column;
+    justify-content: space-between;
+}
+.contPub .cxPub .cardPub .cxIcon{
+    display: flex;
+    justify-content: center;
+}
+
+.contPub .cxPub .cardPub .fa-solid{
+    font-size: 3rem;
+    color: var(--gray-light);
+    margin-bottom: 2rem;
+    color: var(--gray-text);
+}
+.contPub .cxPub .cardPub h3{
+    text-align: center;
+    font-family: var(--font-body);
+    text-transform: uppercase;
+    font-size: .8rem;
+    letter-spacing: 1px;
+}
+.contPub .cxPub .cardPub .txtCardPub p{
+    text-align: center;
+    margin: 1rem 0rem 0rem;
+    font-family: var(--font-body);
+    font-weight: 300;
+    color: var(--gray-text);
+}
+.contPub .cxPub .cardPub a{
+    display: block;
+    text-decoration: none;
+    margin-top: 2rem;
+    font-family: var(--font-body);
+    font-size: .8rem;
+    text-align: center;
+    color: var(--gray-light);
+    background-color: var(--accent);
+    border-radius: .3rem;
+    padding: .5rem 0rem;
+}
+.contPub .cxPub .cardPub:hover{
+    box-shadow: 1px 1px 10px var(--sombra);
+    transition: box-shadow .3s;
+}
+
+/* Contato */
+.contato{
+    background-color: var(--gray-light);
+    padding: 3rem 0rem;
+}
+.contato .cxContato{
+    width: 1200px;
+    margin: 0 auto;
+}
+.contato .cxContato h2{
+    text-align: center;
+    font-family: var(--font-body);
+    font-size: 2rem;
+    font-weight: 900;
+}
+.contato .cxContato h2 span{
+    color: var(--accent);
+}
+.contato .cxContato p{
+    text-align: center;
+    font-family: var(--font-body);
+    color: var(--gray-text);
+    font-weight: 300;
+    font-size: 1rem;
+}
+.contato .cxContato .cxContForm{
+    display: flex;
+    margin: 2rem auto 0rem;
+    gap: 2rem;
+    justify-content: center;
+    align-content: center;
+}
+.contato .cxContato .cxContForm .redesContato a{
+    text-decoration: none;
+    color: var(--gray-text);
+    background-color: var(--bg-light);
+    padding: .5rem;
+    border-radius: .3rem;
+    display: block;
+    margin: 1rem 0rem;
 }
