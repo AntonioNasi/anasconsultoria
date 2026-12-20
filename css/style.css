@@ -6,7 +6,7 @@
     --white: #ffffff;
     --gray-light: #e5e1d8;
     --gray-text: #4a4e52;
-    --sombra: rgba(33, 37, 41, .3);
+    --sombra: 1px 1px 5px rgba(33, 37, 41, .3);
             
     --font-heading: 'Merriweather', serif;
     --font-body: 'Inter', sans-serif;
@@ -105,9 +105,20 @@ header .contHero .hero .r-heroBox img{
 .temas{
     padding: 3rem 0rem;
 }
+.temas h2{
+    text-align: center;
+    font-family: var(--font-body);
+    font-size: 2rem;
+    font-weight: 900;
+}
+.temas #txtDescSect{
+    font-weight: 300;
+    color: var(--gray-text);
+}
 .temas .cxTemas{
     width: 1200px;
     margin: 0 auto;
+    padding: 3rem 0rem;
     display: flex;
     flex-wrap: wrap;
     gap: 2rem;
@@ -122,6 +133,16 @@ header .contHero .hero .r-heroBox img{
     flex-direction: column;
     justify-content: space-between;
     border-radius: .3rem;
+    box-shadow: var(--sombra);
+}
+.temas .cxTemas .temaItem:hover{
+    color: var(--accent);
+    transition: .3s;
+    background-color: var(--white);
+}
+.temas .cxTemas .temaItem:hover a{
+    border-color: var(--accent);
+    transition: .3s;
 }
 .temas .cxTemas .temaItem .temaItemImg{
     width:100%;
@@ -151,6 +172,9 @@ header .contHero .hero .r-heroBox img{
     text-decoration: none;
     color: var(--accent);
     font-size: .8rem;
+    border: solid 1px transparent;
+    border-radius: .3rem;
+    padding: .3rem 0rem;
 }
 
 /* Services */
